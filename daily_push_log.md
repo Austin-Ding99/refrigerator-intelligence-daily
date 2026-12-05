@@ -9642,3 +9642,57 @@
 ---
 本简报由 Refrigerator Industry AI Agent 自动生成
 生成时间：2026-12-04 09:21:41 北京时间
+
+<!-- daily-push:2026-12-05 status=sent generated_at=2026-12-05T16:15:14.029043+08:00 -->
+## 2026-12-05 推送记录
+
+- 生成时间：2026-12-05 16:15:14 北京时间
+- 邮件状态：sent
+- 收录条目：0
+- AnySearch：called，parsed 20 条，retained 0 条
+- AnySearch HTTP：[200, 200, 200, 200]
+- AI总结：skipped_no_candidates
+- 输出文件：`outputs/daily_report_2026-12-05.md` / `outputs/daily_report_2026-12-05.html` / `outputs/daily_report_2026-12-05.json`
+
+### 可补充备注
+
+- 
+
+### 当日推送正文
+
+# 冰箱行业 AI 科技日报
+
+日期：2026-12-05
+
+---
+
+## 运行状态
+
+- 固定源采集：RSS 8 条，官网/网页 31 条
+- AnySearch：已调用 AnySearch v1/search，返回 20 条
+- AnySearch解析：HTTP 200,200,200,200，parsed 20 条，retained 0 条
+- AnySearch raw response sample：`{"code": 0, "message": "success", "request_id": "b243d00417974462a0f98d257f4de6ba", "data": {"results": [{"title": "8 Top Energy Efficient Refrigerator Features That Matter Most", "url": "https://www.grandappliance.com/blog/top-energy-efficient-refrigerator-features?srsltid=AY6E960au27TlEdznEaL7LD1NV1s1FxHTtybrqOgXCP57xH0uGUTz_gx", "snippet": "The advanced temperature management system limits energy consumption by rapidly detecting heat fluctuations when the doors open, restoring the ...", "cont`
+- 过滤结果：原始 59 条，保留 0 条
+- AI总结：无候选内容，未调用模型
+
+---
+
+## 1. 最新技术
+
+最近24小时内暂无更新
+
+## 2. AI赋能应用
+
+最近24小时内暂无更新
+
+## 3. 最新专利
+
+最近24小时内暂无更新
+
+## 4. 市场行情
+
+最近24小时内暂无更新
+
+---
+本简报由 Refrigerator Industry AI Agent 自动生成
+生成时间：2026-12-05 16:15:14 北京时间
