@@ -9858,3 +9858,57 @@
 ---
 本简报由 Refrigerator Industry AI Agent 自动生成
 生成时间：2026-12-08 19:09:12 北京时间
+
+<!-- daily-push:2026-12-09 status=sent generated_at=2026-12-09T19:52:07.500371+08:00 -->
+## 2026-12-09 推送记录
+
+- 生成时间：2026-12-09 19:52:07 北京时间
+- 邮件状态：sent
+- 收录条目：0
+- AnySearch：called，parsed 20 条，retained 0 条
+- AnySearch HTTP：[200, 200, 200, 200]
+- AI总结：skipped_no_candidates
+- 输出文件：`outputs/daily_report_2026-12-09.md` / `outputs/daily_report_2026-12-09.html` / `outputs/daily_report_2026-12-09.json`
+
+### 可补充备注
+
+- 
+
+### 当日推送正文
+
+# 冰箱行业 AI 科技日报
+
+日期：2026-12-09
+
+---
+
+## 运行状态
+
+- 固定源采集：RSS 8 条，官网/网页 31 条
+- AnySearch：已调用 AnySearch v1/search，返回 20 条
+- AnySearch解析：HTTP 200,200,200,200，parsed 20 条，retained 0 条
+- AnySearch raw response sample：`{"code": 0, "message": "success", "request_id": "b4b4ec33969a49848aa464447e144493", "data": {"results": [{"title": "8 Top Energy Efficient Refrigerator Features That Matter Most", "url": "https://www.grandappliance.com/blog/top-energy-efficient-refrigerator-features?srsltid=AY6E962pzf4xrZxmPn8GMtcSb5_CkU_B7YN7j-tlG8tnGB6cB7kTHz0B", "snippet": "Variable Speed Fans: Variable speed compressors and fans spin only as fast as needed to distribute cold air, reducing overall electricity draw.", "content`
+- 过滤结果：原始 59 条，保留 0 条
+- AI总结：无候选内容，未调用模型
+
+---
+
+## 1. 最新技术
+
+最近24小时内暂无更新
+
+## 2. AI赋能应用
+
+最近24小时内暂无更新
+
+## 3. 最新专利
+
+最近24小时内暂无更新
+
+## 4. 市场行情
+
+最近24小时内暂无更新
+
+---
+本简报由 Refrigerator Industry AI Agent 自动生成
+生成时间：2026-12-09 19:52:07 北京时间
