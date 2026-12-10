@@ -9912,3 +9912,57 @@
 ---
 本简报由 Refrigerator Industry AI Agent 自动生成
 生成时间：2026-12-09 19:52:07 北京时间
+
+<!-- daily-push:2026-12-10 status=sent generated_at=2026-12-10T22:45:28.268377+08:00 -->
+## 2026-12-10 推送记录
+
+- 生成时间：2026-12-10 22:45:28 北京时间
+- 邮件状态：sent
+- 收录条目：0
+- AnySearch：called，parsed 20 条，retained 0 条
+- AnySearch HTTP：[200, 200, 200, 200]
+- AI总结：skipped_no_candidates
+- 输出文件：`outputs/daily_report_2026-12-10.md` / `outputs/daily_report_2026-12-10.html` / `outputs/daily_report_2026-12-10.json`
+
+### 可补充备注
+
+- 
+
+### 当日推送正文
+
+# 冰箱行业 AI 科技日报
+
+日期：2026-12-10
+
+---
+
+## 运行状态
+
+- 固定源采集：RSS 8 条，官网/网页 31 条
+- AnySearch：已调用 AnySearch v1/search，返回 20 条
+- AnySearch解析：HTTP 200,200,200,200，parsed 20 条，retained 0 条
+- AnySearch raw response sample：`{"code": 0, "message": "success", "request_id": "a0b6c6f960ee4d67bf131a2eb5a45cf7", "data": {"results": [{"title": "Multiple Pathways to Super-Efficient Refrigerators - epa nepis", "url": "https://www.google.com/url?opi=89978449&q=CAESdAHEIkXX_fMbyDlB5Muzg-kXw7NWYXQM7XEdyPOiOv_sYF6IJLaAqVD9K74mZs2iw06v7vXbck0w3qPr_lvkwZ1VQvkmJFUExFFZRmeXSSP2UlxGigN61cfvUDebzmkoCMv4P_9GhPLg7Sm1YIaAMQILGqVC&sa=U&uoh=3&ved=2ahUKEwjj6rqIismYAxVZ6ckDHXBpEXkQFnoECAgQAg&usg=AOvVaw2Ob6woo2j5PO5dbGZcXs6i", "snippet": "As`
+- 过滤结果：原始 59 条，保留 0 条
+- AI总结：无候选内容，未调用模型
+
+---
+
+## 1. 最新技术
+
+最近24小时内暂无更新
+
+## 2. AI赋能应用
+
+最近24小时内暂无更新
+
+## 3. 最新专利
+
+最近24小时内暂无更新
+
+## 4. 市场行情
+
+最近24小时内暂无更新
+
+---
+本简报由 Refrigerator Industry AI Agent 自动生成
+生成时间：2026-12-10 22:45:28 北京时间
