@@ -9966,3 +9966,57 @@
 ---
 本简报由 Refrigerator Industry AI Agent 自动生成
 生成时间：2026-12-10 22:45:28 北京时间
+
+<!-- daily-push:2026-12-11 status=sent generated_at=2026-12-11T23:35:54.947239+08:00 -->
+## 2026-12-11 推送记录
+
+- 生成时间：2026-12-11 23:35:54 北京时间
+- 邮件状态：sent
+- 收录条目：0
+- AnySearch：called，parsed 20 条，retained 0 条
+- AnySearch HTTP：[200, 200, 200, 200]
+- AI总结：skipped_no_candidates
+- 输出文件：`outputs/daily_report_2026-12-11.md` / `outputs/daily_report_2026-12-11.html` / `outputs/daily_report_2026-12-11.json`
+
+### 可补充备注
+
+- 
+
+### 当日推送正文
+
+# 冰箱行业 AI 科技日报
+
+日期：2026-12-11
+
+---
+
+## 运行状态
+
+- 固定源采集：RSS 8 条，官网/网页 31 条
+- AnySearch：已调用 AnySearch v1/search，返回 20 条
+- AnySearch解析：HTTP 200,200,200,200，parsed 20 条，retained 0 条
+- AnySearch raw response sample：`{"code": 0, "message": "success", "request_id": "3ab5ae7b898142cb874f03ed44ba492d", "data": {"results": [{"title": "Multiple Pathways to Super-Efficient Refrigerators", "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=910181GB.TXT", "snippet": "Pathway 3 examines the effects of a higher EER compressor and the use of thick-wall cabinet insulation. Steps 1 through 4 are sample changes from the ...", "content": "Pathway 3 examines the effects of a higher EER compressor and the use of thick-wall `
+- 过滤结果：原始 59 条，保留 0 条
+- AI总结：无候选内容，未调用模型
+
+---
+
+## 1. 最新技术
+
+最近24小时内暂无更新
+
+## 2. AI赋能应用
+
+最近24小时内暂无更新
+
+## 3. 最新专利
+
+最近24小时内暂无更新
+
+## 4. 市场行情
+
+最近24小时内暂无更新
+
+---
+本简报由 Refrigerator Industry AI Agent 自动生成
+生成时间：2026-12-11 23:35:54 北京时间
