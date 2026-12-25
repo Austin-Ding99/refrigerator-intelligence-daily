@@ -10668,3 +10668,57 @@
 ---
 本简报由 Refrigerator Industry AI Agent 自动生成
 生成时间：2026-12-24 14:35:18 北京时间
+
+<!-- daily-push:2026-12-25 status=sent generated_at=2026-12-25T14:47:46.627371+08:00 -->
+## 2026-12-25 推送记录
+
+- 生成时间：2026-12-25 14:47:46 北京时间
+- 邮件状态：sent
+- 收录条目：0
+- AnySearch：called，parsed 20 条，retained 0 条
+- AnySearch HTTP：[200, 200, 200, 200]
+- AI总结：skipped_no_candidates
+- 输出文件：`outputs/daily_report_2026-12-25.md` / `outputs/daily_report_2026-12-25.html` / `outputs/daily_report_2026-12-25.json`
+
+### 可补充备注
+
+- 
+
+### 当日推送正文
+
+# 冰箱行业 AI 科技日报
+
+日期：2026-12-25
+
+---
+
+## 运行状态
+
+- 固定源采集：RSS 8 条，官网/网页 31 条
+- AnySearch：已调用 AnySearch v1/search，返回 20 条
+- AnySearch解析：HTTP 200,200,200,200，parsed 20 条，retained 0 条
+- AnySearch raw response sample：`{"code": 0, "message": "success", "request_id": "ab24b2f16c914a5aaa1cce1f91e3a211", "data": {"results": [{"title": "6.4 Refrigerators | EGEE 102 - Dutton Institute", "url": "https://courses.ems.psu.edu/egee102/node/2402", "snippet": "A refrigerator is a heat mover. Its job is to extract thermal energy from the cool interior and push it out into the warmer kitchen.", "content": "A refrigerator is a heat mover. Its job is to extract thermal energy from the cool interior and push it out into the wa`
+- 过滤结果：原始 59 条，保留 0 条
+- AI总结：无候选内容，未调用模型
+
+---
+
+## 1. 最新技术
+
+最近24小时内暂无更新
+
+## 2. AI赋能应用
+
+最近24小时内暂无更新
+
+## 3. 最新专利
+
+最近24小时内暂无更新
+
+## 4. 市场行情
+
+最近24小时内暂无更新
+
+---
+本简报由 Refrigerator Industry AI Agent 自动生成
+生成时间：2026-12-25 14:47:46 北京时间
